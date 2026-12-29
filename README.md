@@ -10,3 +10,9 @@ Traducción al español (España) del juego de PSP **Wizardry EMPIRE III ~Ancest
 ## Estado
 Beta. Menús, diálogos, hechizos, objetos, hoja de personaje y combate traducidos. El vídeo de apertura (en inglés) no se puede cambiar.
 Si encuentras texto cortado o errores, abre un issue con una captura.
+
+## Capturas
+![](screenshots/01.jpg)
+![](screenshots/02.jpg)
+![](screenshots/03.jpg)
+![](screenshots/04.jpg)
